@@ -1,49 +1,29 @@
-<p align="center">
-  <img src="Art/app-icon-1024.png" width="112" alt="Qasim logo" />
-</p>
+<p align="center"><img src="docs/images/icon.png" width="112" alt="Qasim app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/glow.svg?title=Qasim&subtitle=A+focus+companion+for+your+Mac&logo=apple&mode=dark" />
-    <img alt="Qasim" src="https://shieldcn.dev/header/glow.svg?title=Qasim&subtitle=A+focus+companion+for+your+Mac&logo=apple&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Qasim</h1>
 
-<p align="center">
-  <img alt="macOS 14+" src="https://shieldcn.dev/badge/macOS-14%2B-black.svg?variant=secondary&logo=apple" />
-  <img alt="Swift" src="https://shieldcn.dev/badge/Swift-SwiftUI-f05138.svg?variant=secondary&logo=swift" />
-  <a href="https://github.com/thiernoyunus/qasim"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/qasim.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/qasim"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/qasim.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>A little character that keeps you focused on your Mac.</strong></p>
 
-# Qasim
+<p align="center">Mac · macOS 14 or newer</p>
 
-Qasim is a macOS focus companion that notices when you leave the apps or websites chosen for a session, then responds using the character and tone you selected.
+<p align="center"><img src="docs/images/choose-companion.jpg" width="420" alt="Qasim asking who should keep you company, with five characters to pick from"></p>
 
-## Requirements
+## Pick who keeps you company
 
-- macOS 14 or newer
-- Xcode 16 or newer
-- [XcodeGen](https://github.com/yonaskolb/XcodeGen)
+Choose a character: Qasim the hype man, Hana the dramatic big sister, Nur the silent judge, Ahmed the nonchalant one, or Safa who is sweet but savage. Each one talks to you in their own way.
 
-## Run locally
+## Stay on task
 
-```sh
-xcodegen generate
-./script/build_and_run.sh --verify
-```
+Before a focus session, pick the apps and websites you want to stay in. If you wander off to something else, your character notices and tells you.
 
-## Release
+## Your activity stays on your Mac
 
-Qasim ships as a notarized universal app for Apple silicon and Intel Macs. The release script creates an updater ZIP, a drag-to-Applications DMG, a GitHub release, and the Sparkle update feed.
+Nothing about what you do is sent anywhere. Prayer times for "My location" are worked out on your Mac. If you choose a city instead, only the city and country name are sent to `api.aladhan.com` to look up the times.
 
-```sh
-xcrun notarytool store-credentials qasim-notary
-./script/release.sh 1.0.1
-```
+## Get started
 
-The script expects a Developer ID Application certificate, GitHub CLI access to `thiernoyunus/qasim-updates`, and a clean local clone at `~/Coding/qasim-updates`.
+There is no download page yet. Build the app yourself (below) and open it.
 
-## Privacy
+## Build it yourself
 
-Focus activity and exact location stay on the Mac. “My location” prayer times are calculated locally. City mode sends only the selected city and country to `api.aladhan.com` to fetch prayer times. Website logos in Analytics and session setup are loaded straight from each site (for example `youtube.com/favicon.ico`), never from a third-party icon service.
+You need Xcode 16 or newer and [XcodeGen](https://github.com/yonaskolb/XcodeGen). Run `xcodegen generate`, then `./script/build_and_run.sh`.
